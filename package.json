@@ -2,13 +2,15 @@
   "name": "spec-to-ticket",
   "version": "0.1.0",
   "description": "Turn a markdown spec into a Linear issue",
+  "license": "MIT",
   "type": "module",
   "bin": {
     "spec-to-ticket": "dist/index.js"
   },
   "files": [
     "dist",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "tsc",
