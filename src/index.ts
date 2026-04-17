@@ -1,2 +1,4 @@
 #!/usr/bin/env node
-console.log('spec-to-ticket (stub)');
+import { run } from './cli.js';
+
+run(process.argv);
